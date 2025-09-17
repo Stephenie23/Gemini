@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            font-family: "Poppins", sans-serif;
+            background-color: white;
+            margin: 50px 50px 0px 50px;
+            display: flex;
+            flex-direction: column;
+        }
+        .main{
+            flex: 1;
+        }
+        .logo{
+            font-size: 1.5rem;
+            color: green;
+            font-style: italic ;
+        }
+        footer{
+            color: green;
+            font-size: 1rem;
+            text-align: right;
+        }
+        h1{
+            font-size:5em;
+        }
+        span{
+            color: blue;
+        }
+        .title-image{
+            height: 200px;
+            width: 200px;
+            float: left;
+            margin-right: 20px;
+        }
+        .card{
+            width: 45%;
+             
+        }
+        .left{
+            float: left;
+        }
+        .right{
+            float: right;
+        }
+        @media (max-width:700px)  {
+            h1{
+                font-size: 3em;
+                text-align: center;
+            }
+            .card{
+                width: 100%;
+                display: block;
+                margin-bottom: 30px;
+                text-align: justify;
+            }
+            .title-image{
+                margin-bottom: 10px;
+                width: 100%;
+                display: inline;
+                object-fit: cover;
+            }
+            
+        }
+        
+        
+    </style>
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="Main">
+        <div class="logo">GEMINI</div>
+        <h1> We are a <span>Creative</span> web  and Mobile Design Agency</h1>
+        <div class="left card">
+        <img src="logo1.jpg" alt="Belle" class="title-image">
+         <h2> Dolores</h2>
+        <p class="card-text"> Encanto” tells the tale of an extraordinary family, the Madrigals, who live hidden in the mountains of Colombia, in a magical house, in a vibrant town, in a wondrous, charmed place called an Encanto.</p>
+    </div>
+    <div class="right card">
+    <img src="logo.jpg" alt="" class="title-image">
+    <h2> Zootopia</h2>
+    <p class="card-text"> From the largest elephant to the smallest shrew, the city of Zootopia is a mammal metropolis where various animals live and thrive. When Judy Hopps (Ginnifer Goodwin) becomes the first rabbit to join the police force, she quickly learns how tough it is to enforce the law.</p>
+    </div>
+    </div>
+    <footer> Create. Build. Design.</footer>
+</body>
+</html>
